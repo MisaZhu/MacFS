@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# SwiftPM / build artifacts
+.build/
+.swiftpm/
+dist/
+*.xcodeproj
+*.xcworkspace
+
+# Local scratch / test images
+.scratch/
+*.img
+*.raw
