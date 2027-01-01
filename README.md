@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Resources/AppIcon.png" alt="MacFS app icon" width="128" height="128">
+</p>
+
 # MacFS
 
 A macOS menu bar app that mounts MS-DOS (FAT12/16/32), exFAT, and Linux ext2/ext3/ext4 volumes — including internal partitions and external drives — with full read/write access.
